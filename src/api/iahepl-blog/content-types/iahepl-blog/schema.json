@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "iahepl_blogs",
+  "info": {
+    "singularName": "iahepl-blog",
+    "pluralName": "iahepl-blogs",
+    "displayName": "iahepl-blog"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Slug": {
+      "type": "uid"
+    },
+    "cover_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "published_date": {
+      "type": "date"
+    },
+    "blog_content": {
+      "type": "richtext"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}
